@@ -47,12 +47,7 @@ class GeminiProvider(Provider):
         contents: list[dict[str, Any]] = []
         for message in messages:
             if message.role == "tool":
-                role, part = "function", {
-                    "functionResponse": {
-                        "name": message.tool_call_id or "",
-                        "response": {"result": message.content},
-                    }
-                }
+                role, part = "user", {"text": message.content}
             elif message.role == "assistant":
                 role, part = "model", {"text": message.content}
             else:
