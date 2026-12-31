@@ -154,6 +154,7 @@ _BUILTIN: dict[str, str] = {
     "mock": "companyos.providers.mock:MockProvider",
     "anthropic": "companyos.providers.anthropic:AnthropicProvider",
     "openai": "companyos.providers.openai:OpenAIProvider",
+    "gemini": "companyos.providers.gemini:GeminiProvider",
     # OpenAI-compatible servers (Ollama, vLLM, LM Studio, OpenRouter) need only
     # a base_url, so they reuse the same client.
     "local": "companyos.providers.openai:OpenAIProvider",
