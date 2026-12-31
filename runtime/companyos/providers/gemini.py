@@ -20,7 +20,7 @@ class GeminiProvider(Provider):
     """Gemini provider backed by the Google AI Studio REST API."""
 
     name = "gemini"
-    default_model = "gemini-2.5-flash"
+    default_model = "gemini-3.5-flash-lite"
 
     def __init__(self, config: ProviderConfig) -> None:
         super().__init__(config)
